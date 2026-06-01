@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>افتتاح فرع غليلة مول - رأس الخيمة</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Cairo',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    color:#fff;
+    overflow-x:hidden;
+    padding:25px;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    top:-50%;
+    right:-50%;
+    background:
+    radial-gradient(circle,#ffffff18 1px,transparent 1px);
+    background-size:45px 45px;
+    animation:bgMove 35s linear infinite;
+    z-index:-1;
+}
+
+@keyframes bgMove{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+.container{
+    max-width:1050px;
+    margin:auto;
+}
+
+/* Header */
+
+.header{
+    text-align:center;
+    background:linear-gradient(135deg,#f59e0b,#ea580c);
+    padding:40px;
+    border-radius:30px;
+    margin-bottom:30px;
+    box-shadow:0 0 30px rgba(245,158,11,.5);
+    position:relative;
+    overflow:hidden;
+    animation:fadeDown 1.2s ease;
+}
+
+.header::before{
+    content:"🎉";
+    position:absolute;
+    left:20px;
+    top:-10px;
+    font-size:140px;
+    opacity:.08;
+    animation:rotateIcon 8s linear infinite;
+}
+
+.header .icon{
+    font-size:75px;
+    display:block;
+    margin-bottom:15px;
+    animation:rotateIcon 6s linear infinite;
+}
+
+.header h1{
+    font-size:40px;
+    font-weight:900;
+    margin-bottom:15px;
+    animation:pulse 2s infinite;
+}
+
+.header p{
+    font-size:24px;
+    color:#fff7ed;
+}
+
+.sparkles{
+    margin-top:10px;
+    font-size:22px;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes rotateIcon{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.05);}
+    100%{transform:scale(1);}
+}
+
+@keyframes fadeDown{
+    from{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.info-box{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:25px;
+    padding:35px;
+    line-height:2.2;
+    font-size:21px;
+    backdrop-filter:blur(10px);
+    animation:fadeIn 1.5s ease;
+}
+
+.highlight{
+    color:#fcd34d;
+    font-weight:bold;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.05));
+    border-radius:25px;
+    padding:30px;
+    position:relative;
+    overflow:hidden;
+    border:1px solid rgba(255,255,255,.15);
+    transition:.5s;
+    animation:fadeIn 2s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 0 25px rgba(245,158,11,.5);
+}
+
+.card::before{
+    content:"✨";
+    position:absolute;
+    top:-10px;
+    left:-10px;
+    font-size:100px;
+    opacity:.08;
+}
+
+.card h2{
+    color:#fde68a;
+    margin-bottom:18px;
+    font-size:28px;
+}
+
+.card p{
+    margin:10px 0;
+    font-size:19px;
+}
+
+.section{
+    margin-top:30px;
+    background:rgba(255,255,255,.08);
+    padding:30px;
+    border-radius:25px;
+    animation:fadeIn 2.5s ease;
+}
+
+.section h2{
+    color:#fde68a;
+    margin-bottom:18px;
+    font-size:30px;
+}
+
+.section p{
+    font-size:21px;
+    line-height:2.1;
+}
+
+.location{
+    margin-top:35px;
+    text-align:center;
+}
+
+.location a{
+    display:inline-block;
+    background:linear-gradient(135deg,#f59e0b,#ea580c);
+    color:#fff;
+    text-decoration:none;
+    padding:18px 35px;
+    border-radius:50px;
+    font-size:22px;
+    font-weight:bold;
+    transition:.4s;
+    animation:pulse 2s infinite;
+}
+
+.location a:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px rgba(245,158,11,.6);
+}
+
+.footer{
+    text-align:center;
+    margin-top:40px;
+    font-size:24px;
+    color:#e2e8f0;
+    animation:fadeIn 3s ease;
+}
+
+@media(max-width:768px){
+
+    .header h1{
+        font-size:30px;
+    }
+
+    .info-box,
+    .section{
+        font-size:18px;
+    }
+
+    .card h2{
+        font-size:24px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <span class="icon">🎊</span>
+
+        <h1>افتتاح فرع غليلة مول</h1>
+
+        <p>رأس الخيمة - الإمارات العربية المتحدة 🇦🇪</p>
+
+        <div class="sparkles">✨ ✨ ✨</div>
+
+    </div>
+
+    <div class="info-box">
+
+        <p>السادة / المحترمين</p>
+
+        <p>تحية طيبة وبعد ،،،،</p>
+
+        <p>
+            نحيط علم سيادتكم بأنه تم بحمد الله تعالى افتتاح فرع
+            <span class="highlight">
+                ( غليلة مول - رأس الخيمة - الإمارات العربية المتحدة )
+            </span>
+        </p>
+
+        <p>
+            🏢 كود الفرع:
+            <span class="highlight">3088</span>
+        </p>
+
+        <p>
+            📅 تاريخ الافتتاح:
+            <span class="highlight">01 / 06 / 2026</span>
+        </p>
+
+        <p>
+            سائلين المولى عز وجل دوام التوفيق والنجاح.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h2>👤 أمين العهدة</h2>
+
+            <p>الاسم: أحمد محمد عبد الحليم</p>
+
+            <p>🆔 الرقم الوظيفي: 7665</p>
+
+            <p>📞 رقم الجوال: 971545483285</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>⭐ مشرف الفرع</h2>
+
+            <p>الاسم: أحمد سعد أبو المجد</p>
+
+            <p>🆔 الرقم الوظيفي: 7029</p>
+
+            <p>📞 رقم الجوال: 971509918428</p>
+
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <h2>📍 عنوان الفرع</h2>
+
+        <p>
+            رأس الخيمة - غليلة مول - الإمارات العربية المتحدة 🇦🇪
+        </p>
+
+    </div>
+
+    <div class="section">
+
+        <h2>🕒 مواعيد العمل</h2>
+
+        <p>
+            📌 من السبت إلى الجمعة:
+            من الساعة 10:00 صباحاً حتى 11:00 مساءً
+        </p>
+
+    </div>
+
+    <div class="location">
+
+        <a href="https://maps.app.goo.gl/qYRY4kxafPokCkCx5" target="_blank">
+            📍 اضغط هنا للوصول إلى الفرع
+        </a>
+
+    </div>
+
+    <div class="footer">
+        ✨ وتفضلوا بقبول فائق الاحترام والتقدير ✨
+    </div>
+
+</div>
+
+</body>
+</html>
